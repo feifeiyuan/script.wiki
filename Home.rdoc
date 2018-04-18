@@ -1,9 +1,8 @@
- interactive(互动)是目前最常用的调速器, CPU 频率是根据负载实现交互式反应,
- ondemand(一经请求) 
- conserative(保守)
- interative拥有一些不同的参数配置方式。
- 所以并不像一些人说的，什么 ondemand 非常敏感升频降频都快、interative升频快降频慢、conserative升频慢降频快
-
+interactive(互动)是目前最常用的调速器, CPU 频率是根据负载实现交互式反应,
+ondemand(一经请求) 
+conserative(保守)
+interative拥有一些不同的参数配置方式。
+所以并不像一些人说的，什么 ondemand 非常敏感升频降频都快、interative升频快降频慢、conserative升频慢降频快
 实际上每个机制后面都会有一个时间
 
 --------------负载 - 频率机制--------------
