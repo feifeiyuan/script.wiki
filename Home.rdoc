@@ -1,3 +1,5 @@
+= CPU调速器
+https://github.com/feifeiyuan/script/blob/master/cpu_policy.sh
 * interactive(互动)是目前最常用的调速器, CPU 频率是根据负载实现交互式反应
 * ondemand(一经请求) 
 * conserative(保守)
